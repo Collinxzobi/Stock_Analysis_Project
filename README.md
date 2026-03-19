@@ -56,11 +56,11 @@ stock-analysis-dashboard/
 
 1. Clone the repository:
 
-git clone https://github.com/Collinxzob/stock-analysis-dashboard.git
+git clone https://github.com/Collinxzobi/stock_analysis_project.git
 
 Navigate into the project folder:
 
-cd stock-analysis-dashboard
+cd stock_analysis_project
 
 Install the required libraries:
 
