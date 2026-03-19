@@ -1,0 +1,25 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+
+# Data files
+*.csv
+*.xlsx
+
+# Plot outputs
+*.png
+*.jpg
+*.html
+
+# VS Code settings
+.vscode/
+
+# System files
+.DS_Store
